@@ -50,7 +50,7 @@
 		"@slack/web-api": "8.5.0",
 		"@slack/webhook": "8.1.0",
 		"ctrf": "0.6.0",
-		"glob": "15.0.14",
+		"glob": "15.0.18",
 		"handlebars": "4.7.10",
 		"handlebars-helpers-ctrf": "0.1.0",
 		"yargs": "18.2.0"
