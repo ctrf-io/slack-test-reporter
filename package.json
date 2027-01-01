@@ -47,7 +47,7 @@
 		"node": ">=20.19.0"
 	},
 	"dependencies": {
-		"@slack/web-api": "8.5.0",
+		"@slack/web-api": "8.10.0",
 		"@slack/webhook": "8.1.0",
 		"ctrf": "0.6.0",
 		"glob": "15.0.14",
